@@ -270,7 +270,7 @@
 
                   <!-- Header labels -->
                   <text x="36" y="44" class="svg-mono svg-mono--lg" fill="#F4F4F2">CargoHaven / Vessel view</text>
-                  <text x="36" y="62" class="svg-mono svg-mono--sm" fill="#929AA5">Illustrative schematic — not a product screenshot</text>
+                  <text x="36" y="62" class="svg-mono svg-mono--sm" fill="#929AA5">Illustrative schematic</text>
 
                   <!-- Legend -->
                   <g class="svg-mono svg-mono--sm" fill="#929AA5">
@@ -297,7 +297,7 @@
               <p class="project__tagline">Maritime Security Operations, Unified.</p>
               <p class="project__desc">A vessel-centric maritime security operations platform designed to unify physical security, cybersecurity, vessel monitoring, incident management, and fleet-level visibility.</p>
 
-              <p class="project__note"><strong>Independent project, actively developed.</strong> Currently built around simulated vessel, sensor and incident data. Not a commercial deployment.</p>
+              <p class="project__note"><strong>Simulation-driven.</strong> Runs on simulated vessel, sensor and incident data; no live vessel systems are connected.</p>
 
             </div>
 
@@ -318,6 +318,7 @@
                   <h4 class="label">Technology &amp; architecture</h4>
                   <ul class="tags" aria-label="Technologies">
                     <li class="tag">React</li>
+                    <li class="tag">TypeScript</li>
                     <li class="tag">Python</li>
                     <li class="tag">FastAPI</li>
                     <li class="tag">PostgreSQL</li>
@@ -438,7 +439,7 @@
               <p class="project__tagline">AI-powered advertising operations.</p>
               <p class="project__desc">An AI-driven advertising agency concept designed around intelligent workflows, client-specific context, task orchestration, creative intelligence, and controlled AI-assisted execution.</p>
 
-              <p class="project__note"><strong>Independent project under development.</strong> A working system design and backend, not a launched commercial service. AI-assisted output stays behind human approval.</p>
+              <p class="project__note"><strong>Human in the loop.</strong> AI-assisted output stays behind human approval before anything is executed.</p>
 
             </div>
 
@@ -478,6 +479,52 @@
 
         </div>
 
+        <!-- ======================= OTHER WORK =======================
+             Compact list of smaller public projects. Keep it below the
+             featured projects so CargoHaven stays the lead. -->
+        <div class="other-work" data-reveal>
+          <h3 class="other-work__heading label">Other work</h3>
+          <ul class="other-work__list">
+            <li class="other-work__item" id="project-seashield">
+              <p class="other-work__meta label">2026 · Precursor to CargoHaven</p>
+              <div class="other-work__main">
+                <h4 class="other-work__name">SeaShield</h4>
+                <p class="other-work__desc">The maritime security prototype CargoHaven grew out of. A simulation-only FastAPI backend and React interface with live updates over WebSockets, later extended with a PostgreSQL persistence layer and Alembic migrations. Development continued in the CargoHaven repository, which started from SeaShield V1.8.</p>
+                <ul class="tags" aria-label="SeaShield technologies">
+                  <li class="tag">Python</li>
+                  <li class="tag">FastAPI</li>
+                  <li class="tag">React</li>
+                  <li class="tag">WebSockets</li>
+                  <li class="tag">PostgreSQL</li>
+                  <li class="tag">Alembic</li>
+                </ul>
+              </div>
+              <a class="other-work__link" href="https://github.com/nonkylmik/SeaShields---First-engine-migration-for-CargoHaven" data-href="projects.seashield.repo" target="_blank" rel="noopener noreferrer" aria-label="SeaShield repository on GitHub">
+                Repository
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12L12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5"/></svg>
+              </a>
+            </li>
+            <li class="other-work__item" id="project-astra">
+              <p class="other-work__meta label">2025 · IT asset management</p>
+              <div class="other-work__main">
+                <h4 class="other-work__name">Astra</h4>
+                <p class="other-work__desc">An asset lifecycle and maintenance dashboard for IT teams. Asset records with create, edit and delete over a REST API, Chart.js dashboards, a FullCalendar maintenance calendar, live search, light and dark themes, and admin and guest roles.</p>
+                <ul class="tags" aria-label="Astra technologies">
+                  <li class="tag">JavaScript</li>
+                  <li class="tag">HTML</li>
+                  <li class="tag">CSS</li>
+                  <li class="tag">Chart.js</li>
+                  <li class="tag">FullCalendar</li>
+                </ul>
+              </div>
+              <a class="other-work__link" href="https://github.com/nonkylmik/Astra" data-href="projects.astra.repo" target="_blank" rel="noopener noreferrer" aria-label="Astra repository on GitHub">
+                Repository
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12L12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
         <div class="work-foot" data-reveal>
           <p>More code, experiments and work in progress are published on GitHub.</p>
           <a class="link-line" href="https://github.com/nonkylmik" data-href="github" target="_blank" rel="noopener noreferrer">
@@ -510,11 +557,10 @@
             <h3 class="capability__title">AI Engineering</h3>
             <p class="capability__context">Applied in independent projects</p>
             <ul class="list-dash">
-              <li>AI-driven software development</li>
-              <li>AI-assisted workflows</li>
-              <li>Agentic system architecture</li>
-              <li>AI product prototyping</li>
-              <li>Intelligent automation</li>
+              <li>AI-assisted development with Claude Code</li>
+              <li>Agent guidance and repository guardrails (CLAUDE.md, AGENTS.md)</li>
+              <li>AI-assisted UI prototyping with Lovable</li>
+              <li>Agent workflow design with human approval gates</li>
             </ul>
           </article>
 
@@ -575,6 +621,7 @@
             <li class="tag">Python</li>
             <li class="tag">FastAPI</li>
             <li class="tag">React</li>
+            <li class="tag">TypeScript</li>
             <li class="tag">PostgreSQL</li>
             <li class="tag">Redis</li>
             <li class="tag">Dramatiq</li>
@@ -584,7 +631,6 @@
             <li class="tag">Microsoft 365</li>
             <li class="tag">Networking</li>
           </ul>
-          <p class="capabilities-note">Listed as areas of working experience, not certifications or formal proficiency ratings.</p>
         </div>
       </div>
     </section>
@@ -707,11 +753,11 @@
           <p class="section-head__index label"><span class="num">05</span> Contact</p>
         </header>
 
-        <h2 class="contact__title" id="contact-title" data-reveal>Have an idea <span class="muted">worth building?</span></h2>
+        <h2 class="contact__title" id="contact-title" data-reveal>Open to software <span class="muted">engineering opportunities.</span></h2>
 
         <div class="contact__grid">
           <div class="contact__text" data-reveal>
-            <p>Whether you’re developing a new product, exploring AI-driven solutions, or looking for an engineering partner, let’s talk.</p>
+            <p>Interested in software engineering, AI-driven development and full-stack engineering roles in Estonia and across the EU, including remote opportunities.</p>
             <a class="btn btn--primary" data-href="email" data-requires="email" hidden>
               Start a conversation
               <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg>

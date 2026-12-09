@@ -40,7 +40,9 @@ linkedin: "https://www.linkedin.com/in/your-handle/",
 github: "https://github.com/nonkylmik",
 projects: {
   cargohaven: { repo: "" },   // optional public repository URLs
-  larkova:    { repo: "" }
+  larkova:    { repo: "" },
+  seashield:  { repo: "" },   // "Other work" rows
+  astra:      { repo: "" }
 },
 ```
 

@@ -25,10 +25,12 @@ window.SITE_CONFIG = {
   /* Optional public repository / project links. Leave "" to hide. */
   projects: {
     cargohaven: { repo: "https://github.com/nonkylmik/CargoHaven" },
-    larkova: { repo: "" }
+    larkova: { repo: "" },
+    seashield: { repo: "https://github.com/nonkylmik/SeaShields---First-engine-migration-for-CargoHaven" },
+    astra: { repo: "https://github.com/nonkylmik/Astra" }
   },
 
   /* "auto" = show placeholder markers only on localhost or file://
      true   = always show them, false = never show them */
-  showPlaceholders: "auto"
+  showPlaceholders: "true"
 };
