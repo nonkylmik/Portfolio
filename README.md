@@ -11,6 +11,7 @@ A single-page static portfolio site. It uses plain HTML, CSS and JavaScript: no 
 ├── js/main.js            # Navigation, mobile menu, scroll spy, reveals, config binding
 ├── assets/fonts/         # Self-hosted Inter, Space Grotesk, JetBrains Mono (OFL licences included)
 ├── assets/img/           # Favicon (SVG + PNG), app icons, Open Graph image (1200×630)
+│   └── projects/         # Project screenshots (WebP)
 ├── site.webmanifest
 ├── robots.txt
 ├── _headers              # Security headers + caching (Netlify / Cloudflare Pages)
@@ -79,7 +80,8 @@ In `index.html`, duplicate an `<article class="project">` block inside `.project
 
 ## Content notes
 
-- The project visuals are **illustrative SVG diagrams**, labelled as such on the image. They are not product screenshots. Replace them with real screenshots when you have them.
+- **CargoHaven** uses real application screenshots, copied from `docs/screenshots/` in the CargoHaven repository and converted to WebP in `assets/img/projects/cargohaven/`: a full-size file (lossless, pixel-identical to the original PNG) plus an 800 px version for thumbnails and small screens. They show simulated data, and the caption says so. Each image links to its full-size file.
+- **Larkova** uses an illustrative SVG diagram, labelled as such on the image.
 - All claims on the page come from the brief. No metrics, clients, testimonials, dates or certifications were added.
 
 ## Technical summary
