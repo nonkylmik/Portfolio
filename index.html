@@ -9,8 +9,9 @@
   <meta name="theme-color" content="#090B0E">
   <meta name="color-scheme" content="dark">
 
-  <!-- CANONICAL: set your production domain, then uncomment (see README).
-  <link rel="canonical" href="https://YOUR-DOMAIN.com/">
+  <!-- CANONICAL: planned domain is poldre.dev (not yet registered or connected).
+       Uncomment only once the domain serves this site (see README).
+  <link rel="canonical" href="https://poldre.dev/">
   -->
 
   <!-- Open Graph / social preview. For best results make og:image an absolute URL once the domain is known. -->
@@ -22,7 +23,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Karl-Patrik Poldre — Building intelligent software. Engineering what's next.">
   <meta property="og:locale" content="en_US">
-  <!-- <meta property="og:url" content="https://YOUR-DOMAIN.com/"> -->
+  <!-- <meta property="og:url" content="https://poldre.dev/"> -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Karl-Patrik Poldre — AI-Driven Software Engineer">
   <meta name="twitter:description" content="Building intelligent software. AI-driven products, SaaS systems and automation.">
@@ -159,6 +160,10 @@
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 110-4.13 2.07 2.07 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
               LinkedIn
             </a>
+            <a class="icon-link" href="assets/cv/Karl-Patrik-Poldre-CV.pdf" download type="application/pdf">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 2.5H6.5A1.5 1.5 0 005 4v16a1.5 1.5 0 001.5 1.5h11A1.5 1.5 0 0019 20V7.5L14 2.5z"/><path d="M14 2.5v5h5M12 11v6.5M9.25 14.75L12 17.5l2.75-2.75"/></svg>
+              Download CV <span class="icon-link__meta">PDF</span>
+            </a>
           </div>
         </div>
 
@@ -205,7 +210,7 @@
 
           <!-- ======================= PROJECT: CARGOHAVEN ======================= -->
           <article class="project project--cargohaven" id="project-cargohaven" aria-labelledby="cargohaven-title" data-reveal>
-            <div class="project__visual project__visual--sea">
+            <div class="project__visual project__visual--sea project__visual--gallery">
               <figure class="project__figure project__figure--shot">
                 <a class="shot" href="assets/img/projects/cargohaven/dashboard.webp" target="_blank" rel="noopener noreferrer">
                   <img class="shot__img" src="assets/img/projects/cargohaven/dashboard.webp" srcset="assets/img/projects/cargohaven/dashboard-800.webp 800w, assets/img/projects/cargohaven/dashboard.webp 1600w" sizes="(max-width: 1080px) 100vw, 680px" width="1600" height="1000" loading="lazy" decoding="async" alt="CargoHaven security operations dashboard: fleet security status, per-vessel security scores, active incidents, safety rounds and the simulation console with its event log, all on simulated data">
@@ -213,6 +218,26 @@
                 </a>
                 <figcaption class="shot__caption label">Security operations dashboard · simulated data</figcaption>
               </figure>
+              <ul class="shots" aria-label="More CargoHaven screenshots">
+                <li>
+                  <figure class="shots__item">
+                    <a class="shot" href="assets/img/projects/cargohaven/tactical-map.webp" target="_blank" rel="noopener noreferrer">
+                      <img class="shot__img" src="assets/img/projects/cargohaven/tactical-map-800.webp" width="800" height="500" loading="lazy" decoding="async" alt="CargoHaven tactical map: simulated vessel positions coloured by security status, open-incident badges, filters, the vessel list and the selected vessel's context panel">
+                      <span class="sr-only"> (opens full-size image in a new tab)</span>
+                    </a>
+                    <figcaption class="shot__caption label">Tactical map</figcaption>
+                  </figure>
+                </li>
+                <li>
+                  <figure class="shots__item">
+                    <a class="shot" href="assets/img/projects/cargohaven/incident-management.webp" target="_blank" rel="noopener noreferrer">
+                      <img class="shot__img" src="assets/img/projects/cargohaven/incident-management-800.webp" width="800" height="500" loading="lazy" decoding="async" alt="CargoHaven incident management: incident queue with severity, status and assignee, and the selected incident's timeline, related events and investigation notes">
+                      <span class="sr-only"> (opens full-size image in a new tab)</span>
+                    </a>
+                    <figcaption class="shot__caption label">Incident management</figcaption>
+                  </figure>
+                </li>
+              </ul>
             </div>
 
             <div class="project__body">
@@ -235,27 +260,6 @@
                   <li><strong>Tested and migration-managed.</strong> 188 backend test functions, a 12-table SQLAlchemy schema with 6 Alembic migrations, and automated CI covering frontend and backend checks.</li>
                 </ul>
               </div>
-
-              <ul class="shots" aria-label="More CargoHaven screenshots">
-                <li>
-                  <figure class="shots__item">
-                    <a class="shot" href="assets/img/projects/cargohaven/tactical-map.webp" target="_blank" rel="noopener noreferrer">
-                      <img class="shot__img" src="assets/img/projects/cargohaven/tactical-map-800.webp" width="800" height="500" loading="lazy" decoding="async" alt="CargoHaven tactical map: simulated vessel positions coloured by security status, open-incident badges, filters, the vessel list and the selected vessel's context panel">
-                      <span class="sr-only"> (opens full-size image in a new tab)</span>
-                    </a>
-                    <figcaption class="shot__caption label">Tactical map</figcaption>
-                  </figure>
-                </li>
-                <li>
-                  <figure class="shots__item">
-                    <a class="shot" href="assets/img/projects/cargohaven/incident-management.webp" target="_blank" rel="noopener noreferrer">
-                      <img class="shot__img" src="assets/img/projects/cargohaven/incident-management-800.webp" width="800" height="500" loading="lazy" decoding="async" alt="CargoHaven incident management: incident queue with severity, status and assignee, and the selected incident's timeline, related events and investigation notes">
-                      <span class="sr-only"> (opens full-size image in a new tab)</span>
-                    </a>
-                    <figcaption class="shot__caption label">Incident management</figcaption>
-                  </figure>
-                </li>
-              </ul>
             </div>
 
             <div class="project__footer">
@@ -298,95 +302,34 @@
 
           <!-- ======================= PROJECT: LARKOVA ======================= -->
           <article class="project project--larkova project--flip" id="project-larkova" aria-labelledby="larkova-title" data-reveal>
-            <div class="project__visual project__visual--sand">
-              <figure class="project__figure">
-                <svg class="project__svg" viewBox="0 0 720 420" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="lk-svg-title lk-svg-desc">
-                  <title id="lk-svg-title">Larkova — conceptual workflow architecture</title>
-                  <desc id="lk-svg-desc">A conceptual diagram: a client brief and client-scoped context feed an orchestrator, which delegates to research, strategy and creative agents. Their output passes a human approval gate before execution, with a revise loop back to the orchestrator. PostgreSQL, Redis and Dramatiq workers form the infrastructure layer.</desc>
-                  <defs>
-                    <marker id="lk-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-                      <path d="M0 0L8 4L0 8" fill="none" stroke="#D6C8A8" stroke-opacity="0.7" stroke-width="1.2"/>
-                    </marker>
-                  </defs>
-
-                  <text x="36" y="44" class="svg-mono svg-mono--lg" fill="#F4F4F2">Larkova / Workflow model</text>
-                  <text x="36" y="62" class="svg-mono svg-mono--sm" fill="#929AA5">Conceptual architecture — work in progress</text>
-
-                  <!-- Revise loop (approval → orchestrator) -->
-                  <path d="M611 132V100Q611 92 603 92H273Q265 92 265 100V146" fill="none" stroke="#D6C8A8" stroke-opacity="0.35" stroke-dasharray="3 5" marker-end="url(#lk-arrow)"/>
-                  <text x="404" y="86" class="svg-mono svg-mono--sm" fill="#929AA5">Revise</text>
-
-                  <!-- Edges -->
-                  <g fill="none" stroke="#D6C8A8" stroke-opacity="0.45" stroke-width="1">
-                    <path d="M162 154C182 154 180 186 198 186" marker-end="url(#lk-arrow)"/>
-                    <path d="M162 232C182 232 180 196 198 196" marker-end="url(#lk-arrow)"/>
-                    <path d="M332 191C350 191 348 130 366 130" marker-end="url(#lk-arrow)"/>
-                    <path d="M332 191H366" marker-end="url(#lk-arrow)"/>
-                    <path d="M332 191C350 191 348 252 366 252" marker-end="url(#lk-arrow)"/>
-                    <path d="M498 130C518 130 516 152 534 152" marker-end="url(#lk-arrow)"/>
-                    <path d="M498 191C518 191 516 164 534 164" marker-end="url(#lk-arrow)"/>
-                    <path d="M498 252C520 252 516 176 534 176" marker-end="url(#lk-arrow)"/>
-                    <path d="M611 188V226" marker-end="url(#lk-arrow)"/>
-                  </g>
-                  <!-- Infra link -->
-                  <path d="M265 230V314" stroke="#D6C8A8" stroke-opacity="0.25" stroke-dasharray="2 4"/>
-
-                  <!-- Inputs -->
-                  <g>
-                    <rect x="32" y="134" width="130" height="40" rx="3" fill="#15130F" stroke="#D6C8A8" stroke-opacity="0.35"/>
-                    <text x="46" y="158" class="svg-mono svg-mono--sm" fill="#F4F4F2">Client brief</text>
-                    <rect x="32" y="206" width="130" height="52" rx="3" fill="#15130F" stroke="#D6C8A8" stroke-opacity="0.35"/>
-                    <text x="46" y="228" class="svg-mono svg-mono--sm" fill="#F4F4F2">Client context</text>
-                    <text x="46" y="245" class="svg-sans" fill="#929AA5">scoped knowledge</text>
-                  </g>
-
-                  <!-- Orchestrator -->
-                  <g>
-                    <rect x="198" y="152" width="134" height="78" rx="3" fill="#1A1813" stroke="#D6C8A8" stroke-opacity="0.85" stroke-width="1.25"/>
-                    <text x="212" y="180" class="svg-mono svg-mono--sm" fill="#D6C8A8">Orchestrator</text>
-                    <text x="212" y="199" class="svg-sans" fill="#F4F4F2">task planning</text>
-                    <text x="212" y="214" class="svg-sans" fill="#929AA5">&amp; delegation</text>
-                  </g>
-
-                  <!-- Agents -->
-                  <g class="svg-mono svg-mono--sm" fill="#F4F4F2">
-                    <rect x="366" y="112" width="132" height="36" rx="3" fill="#15130F" stroke="#D6C8A8" stroke-opacity="0.35"/>
-                    <text x="380" y="134">Research agent</text>
-                    <rect x="366" y="173" width="132" height="36" rx="3" fill="#15130F" stroke="#D6C8A8" stroke-opacity="0.35"/>
-                    <text x="380" y="195">Strategy agent</text>
-                    <rect x="366" y="234" width="132" height="36" rx="3" fill="#15130F" stroke="#D6C8A8" stroke-opacity="0.35"/>
-                    <text x="380" y="256">Creative agent</text>
-                  </g>
-
-                  <!-- Human approval gate -->
-                  <g>
-                    <rect x="534" y="134" width="154" height="54" rx="3" fill="#1A1813" stroke="#D6C8A8" stroke-opacity="0.85" stroke-width="1.25"/>
-                    <rect x="548" y="155" width="8" height="8" transform="rotate(45 552 159)" fill="#D6C8A8"/>
-                    <text x="566" y="157" class="svg-mono svg-mono--sm" fill="#D6C8A8">Human approval</text>
-                    <text x="566" y="174" class="svg-sans" fill="#929AA5">governance gate</text>
-                  </g>
-
-                  <!-- Execution -->
-                  <g>
-                    <rect x="534" y="228" width="154" height="42" rx="3" fill="#15130F" stroke="#D6C8A8" stroke-opacity="0.35"/>
-                    <text x="548" y="253" class="svg-mono svg-mono--sm" fill="#F4F4F2">Controlled execution</text>
-                  </g>
-
-                  <!-- Infrastructure layer -->
-                  <path d="M32 314H688" stroke="#D6C8A8" stroke-opacity="0.18"/>
-                  <text x="32" y="306" class="svg-mono svg-mono--sm" fill="#7C848F">Infrastructure layer</text>
-                  <g class="svg-mono svg-mono--sm" fill="#F4F4F2">
-                    <rect x="32" y="328" width="150" height="34" rx="3" fill="none" stroke="#F4F4F2" stroke-opacity="0.14"/>
-                    <text x="46" y="349">PostgreSQL</text>
-                    <rect x="196" y="328" width="150" height="34" rx="3" fill="none" stroke="#F4F4F2" stroke-opacity="0.14"/>
-                    <text x="210" y="349">Redis</text>
-                    <rect x="360" y="328" width="150" height="34" rx="3" fill="none" stroke="#F4F4F2" stroke-opacity="0.14"/>
-                    <text x="374" y="349">Dramatiq workers</text>
-                    <rect x="524" y="328" width="164" height="34" rx="3" fill="none" stroke="#F4F4F2" stroke-opacity="0.14"/>
-                    <text x="538" y="349">Client-scoped perms</text>
-                  </g>
-                </svg>
+            <div class="project__visual project__visual--sand project__visual--gallery">
+              <figure class="project__figure project__figure--shot">
+                <a class="shot" href="assets/img/projects/larkova/dashboard.webp" target="_blank" rel="noopener noreferrer">
+                  <img class="shot__img" src="assets/img/projects/larkova/dashboard.webp" srcset="assets/img/projects/larkova/dashboard-800.webp 800w, assets/img/projects/larkova/dashboard.webp 1425w" sizes="(max-width: 1080px) 100vw, 680px" width="1425" height="836" loading="lazy" decoding="async" alt="Larkova Agency OS dashboard: agency overview banner for Milestone 1 (identity and access), system status showing the API, PostgreSQL database, row-level security self-check and Redis as operational, and workforce, task, client and usage panels marked as planned for later milestones">
+                  <span class="sr-only"> (opens full-size image in a new tab)</span>
+                </a>
+                <figcaption class="shot__caption label">Agency dashboard · Milestone 1</figcaption>
               </figure>
+              <ul class="shots" aria-label="More Larkova screenshots">
+                <li>
+                  <figure class="shots__item">
+                    <a class="shot" href="assets/img/projects/larkova/clients.webp" target="_blank" rel="noopener noreferrer">
+                      <img class="shot__img" src="assets/img/projects/larkova/clients-800.webp" width="800" height="500" loading="lazy" decoding="async" alt="Larkova clients page: create a client account; data access requires a per-client grant or the owner role">
+                      <span class="sr-only"> (opens full-size image in a new tab)</span>
+                    </a>
+                    <figcaption class="shot__caption label">Clients &amp; access</figcaption>
+                  </figure>
+                </li>
+                <li>
+                  <figure class="shots__item">
+                    <a class="shot" href="assets/img/projects/larkova/settings.webp" target="_blank" rel="noopener noreferrer">
+                      <img class="shot__img" src="assets/img/projects/larkova/settings-800.webp" width="800" height="500" loading="lazy" decoding="async" alt="Larkova settings page: password change that signs out other sessions, and organisation members with roles">
+                      <span class="sr-only"> (opens full-size image in a new tab)</span>
+                    </a>
+                    <figcaption class="shot__caption label">Members &amp; sessions</figcaption>
+                  </figure>
+                </li>
+              </ul>
             </div>
 
             <div class="project__body">
@@ -397,35 +340,39 @@
 
               <h3 class="project__title" id="larkova-title">Larkova</h3>
               <p class="project__tagline">AI-powered advertising operations.</p>
-              <p class="project__desc">An AI-driven advertising agency concept designed around intelligent workflows, client-specific context, task orchestration, creative intelligence, and controlled AI-assisted execution.</p>
+              <p class="project__desc">An AI-native advertising agency platform, designed around specialised AI agents that work across multiple clients under human supervision. The first milestone, a secure multi-client foundation, is complete.</p>
 
-              <p class="project__note"><strong>Human in the loop.</strong> AI-assisted output stays behind human approval before anything is executed.</p>
+              <p class="project__note"><strong>AI agents are not built yet.</strong> Agents, task orchestration and campaigns are planned; the design requires human approval for every externally visible or spend-related action.</p>
 
             </div>
 
             <div class="project__footer">
               <div class="project__details">
                 <div>
-                  <h4 class="label">Core concepts</h4>
+                  <h4 class="label">Built so far · Milestone 1</h4>
                   <ul class="list-dash">
-                    <li>AI-powered advertising workflows</li>
-                    <li>Client-specific knowledge</li>
-                    <li>Task orchestration</li>
-                    <li>AI agent architecture</li>
-                    <li>Creative intelligence</li>
-                    <li>Human approval and execution governance</li>
+                    <li>Sign-in with server-side sessions</li>
+                    <li>Organisation members and roles</li>
+                    <li>Clients with brand profiles</li>
+                    <li>Per-client access grants</li>
+                    <li>Append-only audit log</li>
+                    <li>Client isolation with PostgreSQL row-level security</li>
                   </ul>
                 </div>
                 <div>
                   <h4 class="label">Technology &amp; architecture</h4>
                   <ul class="tags" aria-label="Technologies">
                     <li class="tag">Python</li>
+                    <li class="tag">FastAPI</li>
+                    <li class="tag">SQLAlchemy</li>
+                    <li class="tag">Alembic</li>
                     <li class="tag">PostgreSQL</li>
                     <li class="tag">Redis</li>
-                    <li class="tag">Dramatiq</li>
-                    <li class="tag">Client-scoped permissions</li>
-                    <li class="tag">AI workflow orchestration</li>
+                    <li class="tag">React</li>
+                    <li class="tag">TypeScript</li>
+                    <li class="tag">Docker</li>
                   </ul>
+                  <p class="tech-note">PostgreSQL 18 with row-level security, used in development and CI; Redis for rate limiting. Private repository.</p>
                 </div>
               </div>
               <div class="project__links">
@@ -536,8 +483,8 @@
               <li>Full-stack SaaS development</li>
               <li>REST API development</li>
               <li>Python and FastAPI</li>
-              <li>React</li>
-              <li>PostgreSQL</li>
+              <li>React and TypeScript</li>
+              <li>SQLAlchemy and Alembic (SQLite, PostgreSQL)</li>
               <li>Application architecture</li>
             </ul>
           </article>
@@ -548,14 +495,15 @@
               <svg class="capability__icon" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><rect x="3.5" y="3.5" width="21" height="7" rx="1"/><rect x="3.5" y="13.5" width="21" height="7" rx="1"/><path d="M7 7h.01M7 17h.01M14 20.5v4M8 24.5h12"/></svg>
             </div>
             <h3 class="capability__title">Infrastructure &amp; Systems</h3>
-            <p class="capability__context">Professional IT administration experience</p>
+            <p class="capability__context">IT administration internship &amp; project tooling</p>
             <ul class="list-dash">
               <li>Linux administration</li>
-              <li>Docker</li>
               <li>Server administration</li>
               <li>Networking</li>
               <li>Microsoft 365</li>
               <li>Backup systems</li>
+              <li>Endpoint management (Miradore)</li>
+              <li>Docker for development environments</li>
             </ul>
           </article>
 
@@ -565,7 +513,7 @@
               <svg class="capability__icon" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M14 2.5l9.5 3.5v7c0 6-4 10.5-9.5 12.5C8.5 23.5 4.5 19 4.5 13V6L14 2.5z"/><path d="M10 14l3 3 5.5-6"/></svg>
             </div>
             <h3 class="capability__title">Security &amp; Architecture</h3>
-            <p class="capability__context">Professional IT security support &amp; project design</p>
+            <p class="capability__context">IT security support &amp; project design</p>
             <ul class="list-dash">
               <li>Application security principles</li>
               <li>Infrastructure security</li>
@@ -583,11 +531,15 @@
             <li class="tag">FastAPI</li>
             <li class="tag">React</li>
             <li class="tag">TypeScript</li>
+            <li class="tag">JavaScript</li>
+            <li class="tag">SQLAlchemy</li>
+            <li class="tag">Alembic</li>
+            <li class="tag">SQLite</li>
             <li class="tag">PostgreSQL</li>
             <li class="tag">Redis</li>
-            <li class="tag">Dramatiq</li>
             <li class="tag">Docker</li>
             <li class="tag">WebSockets</li>
+            <li class="tag">Git</li>
             <li class="tag">Linux</li>
             <li class="tag">Microsoft 365</li>
             <li class="tag">Networking</li>
@@ -662,23 +614,22 @@
         <div class="about">
           <div class="about__bio" data-reveal>
             <p>I’m a software engineer based in Estonia, building AI-driven products on a foundation of hands-on IT infrastructure work.</p>
-            <p>My background is in IT administration. In a municipal IT environment I supported more than 200 users and 10+ servers, working across Microsoft 365, Linux, networking, server administration, backups and IT security support.</p>
+            <p>My background is in IT administration. During my IT administrator internship at Harku Municipality I supported more than 200 users and 10+ servers, working across Microsoft 365, Linux, networking, server administration, backups, endpoint management and IT security support.</p>
             <p>Today I build independent software projects, with a focus on AI engineering, SaaS products, software architecture and automation. I bring the same operational mindset to them: clear permissions, dependable systems, and software that holds up once people rely on it.</p>
           </div>
 
-          <aside class="about__record" aria-label="Background summary" data-reveal data-reveal-delay="1">
+          <aside class="about__record" aria-label="At a glance" data-reveal data-reveal-delay="1">
             <div class="record">
               <div class="record__head">
-                <span class="label">Record</span>
+                <span class="label">At a glance</span>
                 <span class="label label--accent">KP / EE</span>
               </div>
 
               <div class="record__group">
-                <h3 class="record__group-title label">Professional experience</h3>
+                <h3 class="record__group-title label">Focus</h3>
                 <dl>
-                  <div><dt>Role</dt><dd>IT administration &amp; infrastructure</dd></div>
-                  <div><dt>Environment</dt><dd>Municipal IT: 200+ users, 10+ servers</dd></div>
-                  <div><dt>Systems</dt><dd>Microsoft 365, Linux, networking, servers, backups, IT security support</dd></div>
+                  <div><dt>Roles</dt><dd>Software engineering, AI-driven development, full-stack and backend</dd></div>
+                  <div><dt>Availability</dt><dd>Estonia and remote across the EU</dd></div>
                 </dl>
               </div>
 
@@ -691,15 +642,57 @@
               </div>
 
               <div class="record__group">
-                <h3 class="record__group-title label">Education &amp; service</h3>
+                <h3 class="record__group-title label">Languages</h3>
                 <dl>
-                  <div><dt>Education</dt><dd lang="et">Tallinna Tööstushariduskeskus<span lang="en"> — Logistics IT systems specialization</span></dd></div>
-                  <div><dt>Service</dt><dd>Military service, Estonian Defence Forces</dd></div>
-                  <div><dt>Based in</dt><dd>Estonia</dd></div>
+                  <div><dt>Estonian</dt><dd>Native</dd></div>
+                  <div><dt>English</dt><dd>Very good</dd></div>
+                  <div><dt>Russian</dt><dd>Very good</dd></div>
                 </dl>
               </div>
             </div>
           </aside>
+
+          <!-- Experience & education timeline: newest first. The 2025 internship
+               and the final year of school overlap; the dates are accurate. -->
+          <div class="journey" data-reveal>
+            <h3 class="journey__heading label" id="journey-title">Experience &amp; education</h3>
+            <ol class="timeline" aria-labelledby="journey-title">
+              <li class="timeline__item">
+                <p class="timeline__date"><time datetime="2025-10">10/2025</time> – <time datetime="2026-06">06/2026</time></p>
+                <div class="timeline__body">
+                  <p class="timeline__kind label">Military service</p>
+                  <h4 class="timeline__title">Estonian Defence Forces</h4>
+                  <p class="timeline__org">Kuperjanovi Infantry Battalion · conscript service</p>
+                  <p class="timeline__text">Teamwork, discipline and responsibility; staying reliable and adaptable under pressure.</p>
+                </div>
+              </li>
+              <li class="timeline__item timeline__item--key">
+                <p class="timeline__date"><time datetime="2025-03">03/2025</time> – <time datetime="2025-09">09/2025</time></p>
+                <div class="timeline__body">
+                  <p class="timeline__kind label label--accent">Professional experience</p>
+                  <h4 class="timeline__title">IT Administrator <span class="timeline__badge">Internship</span></h4>
+                  <p class="timeline__org">Harku Municipality</p>
+                  <ul class="list-dash timeline__list">
+                    <li>IT support for an organisation of 200+ users</li>
+                    <li>Administration of 10+ servers, including Linux systems</li>
+                    <li>Microsoft 365, user and server administration</li>
+                    <li>Network administration and troubleshooting</li>
+                    <li>Backup management and IT security support</li>
+                    <li>Endpoint management with Miradore</li>
+                  </ul>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <p class="timeline__date"><time datetime="2022">2022</time> – <time datetime="2025">2025</time></p>
+                <div class="timeline__body">
+                  <p class="timeline__kind label">Education</p>
+                  <h4 class="timeline__title">Junior Specialist in Logistics IT Systems</h4>
+                  <p class="timeline__org"><span lang="et">Tallinna Tööstushariduskeskus</span> (Tallinn Industrial Education Centre)</p>
+                  <p class="timeline__text">Three-year vocational programme in logistics IT systems.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
         </div>
       </div>
     </section>
@@ -719,10 +712,16 @@
         <div class="contact__grid">
           <div class="contact__text" data-reveal>
             <p>Interested in software engineering, AI-driven development and full-stack engineering roles in Estonia and across the EU, including remote opportunities.</p>
-            <a class="btn btn--primary" data-href="email" data-requires="email" hidden>
-              Start a conversation
-              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg>
-            </a>
+            <div class="contact__actions">
+              <a class="btn btn--primary" data-href="email" data-requires="email" hidden>
+                Start a conversation
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="assets/cv/Karl-Patrik-Poldre-CV.pdf" download type="application/pdf">
+                Download CV <span class="sr-only">(PDF)</span>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2v9M4 7.5l4 4 4-4M2.5 14h11" stroke="currentColor" stroke-width="1.5"/></svg>
+              </a>
+            </div>
           </div>
 
           <ul class="channels" data-reveal data-reveal-delay="1">
