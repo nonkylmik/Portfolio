@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Karl-Patrik Poldre — CV</title>
+<meta name="author" content="Karl-Patrik Poldre">
+<!--
+  Source for assets/cv/Karl-Patrik-Poldre-CV.pdf. Regenerate with headless Chrome
+  (see README, "CV"). Single-column, real text, no icons or rating bars: built to
+  stay readable by applicant tracking systems.
+-->
+<style>
+  @font-face { font-family: "Space Grotesk"; src: url("../assets/fonts/space-grotesk-latin-wght-normal.woff2") format("woff2"); font-weight: 300 700; }
+  @font-face { font-family: "Inter"; src: url("../assets/fonts/inter-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; }
+  @font-face { font-family: "Inter"; src: url("../assets/fonts/inter-latin-ext-wght-normal.woff2") format("woff2"); font-weight: 100 900; unicode-range: U+0100-024F; }
+  @font-face { font-family: "JetBrains Mono"; src: url("../assets/fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+
+  @page { size: A4; margin: 15mm 0 14mm; }
+  @page :first { margin-top: 0; }
+
+  :root {
+    --ink: #12161B;
+    --ink-2: #444C57;
+    --ink-3: #6A727D;
+    --rule: #D9DDE2;
+    --accent: #8CEBDA;        /* portfolio teal: rules and markers only */
+    --accent-ink: #0F6F61;    /* darker teal for text on white (AA contrast) */
+    --band: #090B0E;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    font-family: "Inter", system-ui, sans-serif;
+    font-size: 9.6pt;
+    line-height: 1.5;
+    color: var(--ink);
+    font-variant-ligatures: none;      /* keeps "fi", "fl" extractable as letters */
+    font-feature-settings: "liga" 0, "calt" 0;
+  }
+  a { color: inherit; text-decoration: none; }
+  ul { list-style: none; }
+
+  /* Header band */
+  .band { background: var(--band); color: #F4F4F2; padding: 13mm 16mm 9mm; }
+  .band h1 { font-family: "Space Grotesk", sans-serif; font-weight: 500; font-size: 25pt; letter-spacing: -0.02em; line-height: 1.1; }
+  .band .headline { margin-top: 2mm; font-family: "Space Grotesk", sans-serif; font-size: 11.5pt; color: var(--accent); }
+  .band .location { margin-top: 5mm; padding-top: 3.5mm; border-top: 1px solid #242A32; color: #F4F4F2; font-size: 8.8pt; }
+  .band .contact { display: flex; flex-wrap: wrap; row-gap: 1mm; margin-top: 1.2mm; color: #C9CED4; font-size: 8.8pt; }
+  .band .contact span { white-space: nowrap; }
+  .band .contact span + span::before { content: "  ·  "; color: #7C848F; white-space: pre; }
+
+  main { padding: 7mm 16mm 0; }
+  section { margin-top: 6mm; }
+  section:first-child { margin-top: 0; }
+  h2 {
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 500;
+    font-size: 8.4pt;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent-ink);
+    padding-bottom: 1.6mm;
+    margin-bottom: 3mm;
+    border-bottom: 1px solid var(--rule);
+    /* teal tick on the rule, drawn as a background: no positioning, so the
+       PDF draws headings in reading order */
+    background: linear-gradient(var(--accent), var(--accent)) no-repeat left bottom / 12mm 1px;
+    break-after: avoid;
+  }
+
+  p.summary { color: var(--ink-2); }
+
+  .row { padding: 0.5mm 0; color: var(--ink-2); }   /* label runs into its text: extracts as one line */
+  .row strong { font-weight: 600; color: var(--ink); }
+
+  /* Entries may split between bullets, but a heading never ends a page alone */
+  .entry { break-inside: auto; }
+  .entry.compact { break-inside: avoid; }
+  .entry + .entry { margin-top: 4.5mm; }
+  .entry h3 { break-after: avoid; }
+  .entry .org, .entry .meta { break-after: avoid; }
+  .entry li { break-inside: avoid; }
+  .entry h3 { font-family: "Space Grotesk", sans-serif; font-size: 11pt; font-weight: 600; letter-spacing: -0.01em; }
+  .entry .date { margin-left: 1.5mm; font-family: "JetBrains Mono", monospace; font-weight: 500; font-size: 8.4pt; color: var(--ink-2); }
+  .entry .org { color: var(--ink-2); margin-top: 0.4mm; }
+  .entry .org a { color: var(--accent-ink); }
+  .entry .meta { color: var(--ink-3); font-size: 8.6pt; margin-top: 0.4mm; }
+  .entry ul { margin-top: 1.6mm; }
+  .entry li { padding-left: 4.5mm; color: var(--ink-2); background: linear-gradient(var(--accent-ink), var(--accent-ink)) no-repeat 0 0.72em / 2.4mm 1px; }
+  .entry li + li { margin-top: 0.7mm; }
+  .entry p.text { color: var(--ink-2); margin-top: 1.2mm; }
+
+</style>
+</head>
+<body>
+
+<header class="band">
+  <h1>Karl-Patrik Poldre</h1>
+  <p class="headline">AI-Driven Software Engineer · Full-Stack &amp; SaaS Development</p>
+  <p class="location">Estonia · open to remote roles across the EU</p>
+  <p class="contact">
+    <span><a href="mailto:patrik.poldre@gmail.com">patrik.poldre@gmail.com</a></span>
+    <span><a href="https://github.com/nonkylmik">github.com/nonkylmik</a></span>
+    <span><a href="https://www.linkedin.com/in/karl-patrik-poldre-9296a043b/">linkedin.com/in/karl-patrik-poldre-9296a043b</a></span>
+  </p>
+</header>
+
+<main>
+
+<section>
+  <h2>Professional summary</h2>
+  <p class="summary">AI-driven software developer focused on SaaS applications, backend systems and full-stack development. I combine hands-on IT infrastructure administration with Python backend development in FastAPI, React and TypeScript frontends, REST and WebSocket APIs, and system architecture. I am interested in building practical software products that join thoughtful engineering, automation and AI-assisted development workflows.</p>
+</section>
+
+<section>
+  <h2>Technical skills</h2>
+  <div class="skills">
+    <p class="row"><strong>Languages:</strong> Python, TypeScript, JavaScript, HTML, CSS, SQL</p>
+    <p class="row"><strong>Backend:</strong> FastAPI, REST APIs, WebSockets, SQLAlchemy, Alembic, Pydantic, pytest</p>
+    <p class="row"><strong>Databases:</strong> SQLite; PostgreSQL with row-level security (Larkova, development and CI)</p>
+    <p class="row"><strong>Frontend:</strong> React, TanStack Router and Query, Tailwind CSS, Vite, Chart.js</p>
+    <p class="row"><strong>Tooling:</strong> Git, GitHub Actions CI, Docker and Docker Compose (development environments)</p>
+    <p class="row"><strong>Infrastructure:</strong> Linux, server administration, Microsoft 365, networking, backups, Miradore endpoint management</p>
+    <p class="row"><strong>AI-assisted work:</strong> Claude Code, Lovable, agent guidance files (CLAUDE.md, AGENTS.md)</p>
+  </div>
+</section>
+
+<section>
+  <h2>Professional experience</h2>
+  <div class="entry">
+    <h3>IT Administrator (Internship) <span class="date">· 03/2025 – 09/2025</span></h3>
+    <p class="org">Harku Municipality, Estonia</p>
+    <ul>
+      <li>Supported IT infrastructure for an organisation of 200+ users.</li>
+      <li>Administered 10+ servers, including Linux systems; user and server administration.</li>
+      <li>Microsoft 365 administration.</li>
+      <li>Network administration and troubleshooting.</li>
+      <li>Backup management, IT security support and infrastructure maintenance.</li>
+      <li>Endpoint management with Miradore.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Selected software projects</h2>
+
+  <div class="entry">
+    <h3>CargoHaven: maritime security operations platform <span class="date">· Active</span></h3>
+    <p class="org"><a href="https://github.com/nonkylmik/CargoHaven">github.com/nonkylmik/CargoHaven</a></p>
+    <p class="meta">React, TypeScript, Python, FastAPI, WebSockets, SQLAlchemy, Alembic, SQLite, Docker. Runs entirely on simulated vessel, sensor and incident data; no real vessel systems are connected.</p>
+    <ul>
+      <li>FastAPI REST API with OpenAPI documentation; WebSocket broadcasts are sent after database persistence, and the React client reconnects automatically with exponential backoff.</li>
+      <li>Rule-based incident correlation groups related events into incidents, with validated status transitions, reopening, investigation notes and activity history.</li>
+      <li>SQLAlchemy data layer with a 12-table schema and 6 Alembic migrations; PostgreSQL-ready, not yet verified against a running server.</li>
+      <li>188 backend test functions; GitHub Actions CI runs frontend lint, type-checks, unit tests and build, plus backend tests and migrations.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <h3>Larkova: AI advertising agency platform <span class="date">· In development</span></h3>
+    <p class="meta">Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL, Redis, React, TypeScript, Docker. Private repository.</p>
+    <ul>
+      <li>First milestone complete: sign-in with server-side sessions, roles, per-client access grants and an append-only audit log.</li>
+      <li>Client data isolation enforced by PostgreSQL row-level security as well as the API.</li>
+      <li>AI agents, task orchestration and campaigns are planned and not yet built; the design requires human approval for external or spend-related actions.</li>
+    </ul>
+  </div>
+
+  <div class="entry compact">
+    <h3>SeaShield: maritime security prototype <span class="date">· 2026</span></h3>
+    <p class="org"><a href="https://github.com/nonkylmik/SeaShields---First-engine-migration-for-CargoHaven">github.com/nonkylmik/SeaShields---First-engine-migration-for-CargoHaven</a></p>
+    <p class="text">The earlier prototype that evolved into CargoHaven: FastAPI backend, WebSocket communication and a persistence layer using SQLAlchemy and Alembic, with a SQLite fallback.</p>
+  </div>
+
+  <div class="entry compact">
+    <h3>Astra: IT asset management dashboard <span class="date">· 2025</span></h3>
+    <p class="org"><a href="https://github.com/nonkylmik/Astra">github.com/nonkylmik/Astra</a></p>
+    <p class="text">Frontend application for tracking IT assets: create, edit and delete asset records over a REST API, Chart.js dashboards, a FullCalendar maintenance calendar, live search and light/dark themes. HTML, CSS, JavaScript.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="entry compact">
+    <h3>Junior Specialist in Logistics IT Systems <span class="date">· 2022 – 2025</span></h3>
+    <p class="org">Tallinna Tööstushariduskeskus (Tallinn Industrial Education Centre)</p>
+    <p class="meta">Three-year vocational education</p>
+  </div>
+</section>
+
+<section>
+  <h2>Military service</h2>
+  <div class="entry compact">
+    <h3>Estonian Defence Forces, Kuperjanovi Infantry Battalion <span class="date">· 10/2025 – 06/2026</span></h3>
+    <p class="text">Conscript service. Teamwork, discipline and responsibility; reliable and adaptable under pressure.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Languages</h2>
+  <div class="lang">
+    <p class="row"><strong>Estonian:</strong> Native</p>
+    <p class="row"><strong>English:</strong> Very good</p>
+    <p class="row"><strong>Russian:</strong> Very good</p>
+  </div>
+</section>
+
+</main>
+</body>
+</html>

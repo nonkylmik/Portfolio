@@ -14,6 +14,8 @@ A single-page static portfolio site. It uses plain HTML, CSS and JavaScript: no 
 │   └── projects/         # Project screenshots (WebP)
 ├── site.webmanifest
 ├── robots.txt
+├── assets/cv/            # Downloadable CV (PDF)
+├── cv-source/            # HTML source the CV PDF is printed from
 ├── _headers              # Security headers + caching (Netlify / Cloudflare Pages)
 └── .nojekyll             # Tells GitHub Pages to serve files as-is
 ```
@@ -51,10 +53,24 @@ Set the email and everything that depends on it appears: the "Start a conversati
 
 ## Before deploying: checklist
 
+The planned domain is **poldre.dev**. It is not yet registered or connected, so nothing below is active yet.
+
 1. Fill in `email` and `linkedin` in `js/config.js`.
-2. In `index.html` `<head>`, uncomment the **canonical** link and `og:url`, and set your domain.
-3. Change `og:image` and `twitter:image` to absolute URLs (for example `https://your-domain.com/assets/img/og-image.png`). Some social platforms ignore relative image paths.
-4. Optional: add a `sitemap.xml` and reference it in `robots.txt`.
+2. Once poldre.dev serves this site: in `index.html` `<head>`, uncomment the **canonical** link and `og:url` (already written for `https://poldre.dev/`).
+3. Change `og:image` and `twitter:image` to absolute URLs (`https://poldre.dev/assets/img/og-image.png`). Some social platforms ignore relative image paths.
+4. Add the portfolio URL to the CV header in `cv-source/cv.html` and regenerate the PDF (see "CV").
+5. Optional: add a `sitemap.xml` and reference it in `robots.txt`.
+
+## CV
+
+`assets/cv/Karl-Patrik-Poldre-CV.pdf` is generated from `cv-source/cv.html` with headless Chrome (no other tools):
+
+```bash
+chrome --headless=new --no-pdf-header-footer --virtual-time-budget=4000 \
+  --print-to-pdf="assets/cv/Karl-Patrik-Poldre-CV.pdf" "file:///<absolute path>/cv-source/cv.html"
+```
+
+The CV is single-column with real text, so applicant tracking systems can read it: no icons in place of text, no skill bars. Keep headings and list markers unpositioned (no `position: relative/absolute`); Chrome paints positioned elements later, which scrambles the PDF's reading order. Contact details are limited to email, GitHub and LinkedIn because the file is public.
 
 ## Deploy
 
@@ -81,7 +97,7 @@ In `index.html`, duplicate an `<article class="project">` block inside `.project
 ## Content notes
 
 - **CargoHaven** uses real application screenshots, copied from `docs/screenshots/` in the CargoHaven repository and converted to WebP in `assets/img/projects/cargohaven/`: a full-size file (lossless, pixel-identical to the original PNG) plus an 800 px version for thumbnails and small screens. They show simulated data, and the caption says so. Each image links to its full-size file.
-- **Larkova** uses an illustrative SVG diagram, labelled as such on the image.
+- **Larkova** uses real Milestone 1 screenshots of Larkova Agency OS, copied from `screenshots/after-violet-theme/` in the Larkova repository and converted to WebP in `assets/img/projects/larkova/` (full size plus an 800 px version). The dashboard is cropped above the activity feed, and the account email on the Settings screenshot is masked. Each image links to its full-size file.
 - All claims on the page come from the brief. No metrics, clients, testimonials, dates or certifications were added.
 
 ## Technical summary
