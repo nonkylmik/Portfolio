@@ -171,7 +171,7 @@
             </div>
             <div class="spec__item">
               <dt class="label">Core stack</dt>
-              <dd>Python · FastAPI · React · PostgreSQL</dd>
+              <dd>Python · FastAPI · React · TypeScript</dd>
             </div>
             <div class="spec__item">
               <dt class="label">Foundation</dt>
@@ -206,84 +206,12 @@
           <!-- ======================= PROJECT: CARGOHAVEN ======================= -->
           <article class="project project--cargohaven" id="project-cargohaven" aria-labelledby="cargohaven-title" data-reveal>
             <div class="project__visual project__visual--sea">
-              <figure class="project__figure">
-                <svg class="project__svg" viewBox="0 0 720 420" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="ch-svg-title ch-svg-desc">
-                  <title id="ch-svg-title">CargoHaven — illustrative vessel schematic</title>
-                  <desc id="ch-svg-desc">An illustrative top-down outline of a cargo vessel with camera, access control, alarm and network nodes, and a simulated access event. This is a design illustration, not a product screenshot.</desc>
-                  <defs>
-                  </defs>
-
-                  <!-- Range rings -->
-                  <g fill="none" stroke="#8CEBDA" stroke-opacity="0.13">
-                    <circle cx="390" cy="200" r="95" stroke-dasharray="2 6"/>
-                    <circle cx="390" cy="200" r="175"/>
-                    <circle cx="390" cy="200" r="255" stroke-dasharray="2 6"/>
-                  </g>
-                  <path d="M390 0V420M0 200H720" stroke="#8CEBDA" stroke-opacity="0.07"/>
-
-                  <!-- Heading -->
-                  <path d="M602 200H700" stroke="#8CEBDA" stroke-opacity="0.45" stroke-dasharray="3 5"/>
-                  <text x="652" y="190" class="svg-mono svg-mono--sm" fill="#8CEBDA" fill-opacity="0.7">BOW</text>
-
-                  <!-- Hull -->
-                  <path d="M182 160H470C532 160 576 184 602 200C576 216 532 240 470 240H182Q168 240 168 226V174Q168 160 182 160Z" fill="#8CEBDA" fill-opacity="0.035" stroke="#8CEBDA" stroke-opacity="0.75" stroke-width="1.25"/>
-                  <!-- Superstructure -->
-                  <rect x="178" y="174" width="22" height="52" rx="2" fill="#F4F4F2" fill-opacity="0.08" stroke="#F4F4F2" stroke-opacity="0.28"/>
-                  <!-- Cargo bays -->
-                  <g fill="none" stroke="#F4F4F2" stroke-opacity="0.16">
-                    <rect x="214" y="169" width="34" height="27"/><rect x="252" y="169" width="34" height="27"/><rect x="290" y="169" width="34" height="27"/><rect x="328" y="169" width="34" height="27"/><rect x="366" y="169" width="34" height="27"/><rect x="404" y="169" width="34" height="27"/><rect x="442" y="169" width="34" height="27"/>
-                    <rect x="214" y="204" width="34" height="27"/><rect x="252" y="204" width="34" height="27"/><rect x="290" y="204" width="34" height="27"/><rect x="328" y="204" width="34" height="27"/><rect x="366" y="204" width="34" height="27"/><rect x="404" y="204" width="34" height="27"/><rect x="442" y="204" width="34" height="27"/>
-                  </g>
-
-                  <!-- Sensor nodes: physical (circles) -->
-                  <g class="svg-mono svg-mono--sm" fill="#929AA5">
-                    <circle cx="232" cy="160" r="3.5" fill="#F4F4F2"/>
-                    <path d="M232 156V134" stroke="#F4F4F2" stroke-opacity="0.3"/>
-                    <text x="214" y="128">CAM-01</text>
-
-                    <circle cx="350" cy="160" r="3.5" fill="#F4F4F2"/>
-                    <path d="M350 156V134" stroke="#F4F4F2" stroke-opacity="0.3"/>
-                    <text x="332" y="128">ALM-07</text>
-
-                    <circle cx="440" cy="240" r="3.5" fill="#F4F4F2"/>
-                    <path d="M440 244V266" stroke="#F4F4F2" stroke-opacity="0.3"/>
-                    <text x="422" y="278">CAM-04</text>
-                  </g>
-
-                  <!-- Cyber node (diamond) -->
-                  <g class="svg-mono svg-mono--sm">
-                    <rect x="535" y="195" width="10" height="10" transform="rotate(45 540 200)" fill="none" stroke="#8CEBDA" stroke-width="1.5"/>
-                    <path d="M540 207V266" stroke="#8CEBDA" stroke-opacity="0.35"/>
-                    <text x="516" y="278" fill="#929AA5">NET-01 · OT</text>
-                  </g>
-
-                  <!-- Active simulated event: access control at gangway -->
-                  <g>
-                    <circle cx="189" cy="240" r="13" fill="none" stroke="#8CEBDA" stroke-opacity="0.35"/>
-                    <circle cx="189" cy="240" r="4.5" fill="#8CEBDA"/>
-                    <path d="M189 245V300H170" fill="none" stroke="#8CEBDA" stroke-opacity="0.55"/>
-                    <rect x="36" y="300" width="250" height="62" rx="3" fill="#0A0E12" fill-opacity="0.92" stroke="#8CEBDA" stroke-opacity="0.45"/>
-                    <text x="50" y="321" class="svg-mono svg-mono--sm" fill="#8CEBDA">Simulated event · Access</text>
-                    <text x="50" y="340" class="svg-sans svg-sans--strong" fill="#F4F4F2">ACS-02 Gangway — credential mismatch</text>
-                    <text x="50" y="354" class="svg-sans" fill="#929AA5">Status: under review · linked to CAM-01</text>
-                  </g>
-
-                  <!-- Header labels -->
-                  <text x="36" y="44" class="svg-mono svg-mono--lg" fill="#F4F4F2">CargoHaven / Vessel view</text>
-                  <text x="36" y="62" class="svg-mono svg-mono--sm" fill="#929AA5">Illustrative schematic</text>
-
-                  <!-- Legend -->
-                  <g class="svg-mono svg-mono--sm" fill="#929AA5">
-                    <circle cx="558" cy="40" r="3" fill="#F4F4F2"/>
-                    <text x="568" y="43">Physical</text>
-                    <rect x="555" y="55" width="6" height="6" transform="rotate(45 558 58)" fill="none" stroke="#8CEBDA" stroke-width="1.25"/>
-                    <text x="568" y="61">Cyber</text>
-                  </g>
-
-                  <!-- Layer strip -->
-                  <path d="M36 388H684" stroke="#F4F4F2" stroke-opacity="0.08"/>
-                  <text x="320" y="381" class="svg-mono svg-mono--sm" fill="#7C848F">Physical / Cyber / Sensors / Incidents / Fleet</text>
-                </svg>
+              <figure class="project__figure project__figure--shot">
+                <a class="shot" href="assets/img/projects/cargohaven/dashboard.webp" target="_blank" rel="noopener noreferrer">
+                  <img class="shot__img" src="assets/img/projects/cargohaven/dashboard.webp" srcset="assets/img/projects/cargohaven/dashboard-800.webp 800w, assets/img/projects/cargohaven/dashboard.webp 1600w" sizes="(max-width: 1080px) 100vw, 680px" width="1600" height="1000" loading="lazy" decoding="async" alt="CargoHaven security operations dashboard: fleet security status, per-vessel security scores, active incidents, safety rounds and the simulation console with its event log, all on simulated data">
+                  <span class="sr-only"> (opens full-size image in a new tab)</span>
+                </a>
+                <figcaption class="shot__caption label">Security operations dashboard · simulated data</figcaption>
               </figure>
             </div>
 
@@ -299,6 +227,35 @@
 
               <p class="project__note"><strong>Simulation-driven.</strong> Runs on simulated vessel, sensor and incident data; no live vessel systems are connected.</p>
 
+              <div class="project__highlights">
+                <h4 class="label">Engineering highlights</h4>
+                <ul class="highlights">
+                  <li><strong>Real-time pipeline.</strong> FastAPI REST API with OpenAPI documentation and WebSocket broadcasts after database persistence. The React client reconnects automatically with exponential backoff.</li>
+                  <li><strong>Incident correlation.</strong> Rule-based correlation groups related events into incidents, with validated status transitions, reopening, investigation notes and activity history.</li>
+                  <li><strong>Tested and migration-managed.</strong> 188 backend test functions, a 12-table SQLAlchemy schema with 6 Alembic migrations, and automated CI covering frontend and backend checks.</li>
+                </ul>
+              </div>
+
+              <ul class="shots" aria-label="More CargoHaven screenshots">
+                <li>
+                  <figure class="shots__item">
+                    <a class="shot" href="assets/img/projects/cargohaven/tactical-map.webp" target="_blank" rel="noopener noreferrer">
+                      <img class="shot__img" src="assets/img/projects/cargohaven/tactical-map-800.webp" width="800" height="500" loading="lazy" decoding="async" alt="CargoHaven tactical map: simulated vessel positions coloured by security status, open-incident badges, filters, the vessel list and the selected vessel's context panel">
+                      <span class="sr-only"> (opens full-size image in a new tab)</span>
+                    </a>
+                    <figcaption class="shot__caption label">Tactical map</figcaption>
+                  </figure>
+                </li>
+                <li>
+                  <figure class="shots__item">
+                    <a class="shot" href="assets/img/projects/cargohaven/incident-management.webp" target="_blank" rel="noopener noreferrer">
+                      <img class="shot__img" src="assets/img/projects/cargohaven/incident-management-800.webp" width="800" height="500" loading="lazy" decoding="async" alt="CargoHaven incident management: incident queue with severity, status and assignee, and the selected incident's timeline, related events and investigation notes">
+                      <span class="sr-only"> (opens full-size image in a new tab)</span>
+                    </a>
+                    <figcaption class="shot__caption label">Incident management</figcaption>
+                  </figure>
+                </li>
+              </ul>
             </div>
 
             <div class="project__footer">
@@ -306,12 +263,12 @@
                 <div>
                   <h4 class="label">Key capabilities</h4>
                   <ul class="list-dash">
-                    <li>Maritime security operations</li>
-                    <li>CCTV and camera telemetry</li>
-                    <li>Access control</li>
-                    <li>Sensor and alarm monitoring</li>
-                    <li>Physical and cyber incident management</li>
-                    <li>Fleet analytics and security reporting</li>
+                    <li>Security operations dashboard</li>
+                    <li>Tactical vessel map</li>
+                    <li>Incident correlation and workflow</li>
+                    <li>Safety rounds</li>
+                    <li>Scenario simulation</li>
+                    <li>Risk scoring</li>
                   </ul>
                 </div>
                 <div>
@@ -321,10 +278,13 @@
                     <li class="tag">TypeScript</li>
                     <li class="tag">Python</li>
                     <li class="tag">FastAPI</li>
-                    <li class="tag">PostgreSQL</li>
-                    <li class="tag">Docker</li>
                     <li class="tag">WebSockets</li>
+                    <li class="tag">SQLAlchemy</li>
+                    <li class="tag">Alembic</li>
+                    <li class="tag">SQLite</li>
+                    <li class="tag">Docker</li>
                   </ul>
+                  <p class="tech-note">PostgreSQL-ready: driver and schema support exist, not yet verified against a running server.</p>
                 </div>
               </div>
               <div class="project__links">
@@ -489,14 +449,15 @@
               <p class="other-work__meta label">2026 · Precursor to CargoHaven</p>
               <div class="other-work__main">
                 <h4 class="other-work__name">SeaShield</h4>
-                <p class="other-work__desc">The maritime security prototype CargoHaven grew out of. A simulation-only FastAPI backend and React interface with live updates over WebSockets, later extended with a PostgreSQL persistence layer and Alembic migrations. Development continued in the CargoHaven repository, which started from SeaShield V1.8.</p>
+                <p class="other-work__desc">The maritime security prototype CargoHaven grew out of. FastAPI backend, WebSocket communication and a persistence layer using SQLAlchemy and Alembic, with a SQLite fallback. PostgreSQL-ready, not verified against a running server. Development continued in the CargoHaven repository, which started from SeaShield V1.8.</p>
                 <ul class="tags" aria-label="SeaShield technologies">
                   <li class="tag">Python</li>
                   <li class="tag">FastAPI</li>
                   <li class="tag">React</li>
                   <li class="tag">WebSockets</li>
-                  <li class="tag">PostgreSQL</li>
+                  <li class="tag">SQLAlchemy</li>
                   <li class="tag">Alembic</li>
+                  <li class="tag">SQLite</li>
                 </ul>
               </div>
               <a class="other-work__link" href="https://github.com/nonkylmik/SeaShields---First-engine-migration-for-CargoHaven" data-href="projects.seashield.repo" target="_blank" rel="noopener noreferrer" aria-label="SeaShield repository on GitHub">
@@ -508,7 +469,7 @@
               <p class="other-work__meta label">2025 · IT asset management</p>
               <div class="other-work__main">
                 <h4 class="other-work__name">Astra</h4>
-                <p class="other-work__desc">An asset lifecycle and maintenance dashboard for IT teams. Asset records with create, edit and delete over a REST API, Chart.js dashboards, a FullCalendar maintenance calendar, live search, light and dark themes, and admin and guest roles.</p>
+                <p class="other-work__desc">An asset lifecycle and maintenance dashboard for IT teams. Asset records with create, edit and delete over a REST API, Chart.js dashboards, a FullCalendar maintenance calendar, live search, light and dark themes, and admin and guest views.</p>
                 <ul class="tags" aria-label="Astra technologies">
                   <li class="tag">JavaScript</li>
                   <li class="tag">HTML</li>
