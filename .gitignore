@@ -1,4 +1,15 @@
+# OS
 .DS_Store
 Thumbs.db
-node_modules/
+desktop.ini
+
+# Editors
 .vscode/
+
+# Dependencies and logs (none expected; kept as a safety net)
+node_modules/
+*.log
+
+# Secrets: never commit
+.env
+.env.*

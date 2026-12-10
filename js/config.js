@@ -32,5 +32,5 @@ window.SITE_CONFIG = {
 
   /* "auto" = show placeholder markers only on localhost or file://
      true   = always show them, false = never show them */
-  showPlaceholders: "true"
+  showPlaceholders: "auto"
 };

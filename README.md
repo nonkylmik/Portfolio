@@ -1,23 +1,26 @@
 # Karl-Patrik Poldre — Personal Engineering Portfolio
 
-A single-page static portfolio site. It uses plain HTML, CSS and JavaScript: no framework, no build step, no runtime dependencies and no third-party requests.
+**Live site: [poldre.dev](https://poldre.dev)**
+
+A single-page static portfolio site. It uses plain HTML, CSS and JavaScript: no framework, no build step, no runtime dependencies and no third-party requests. It is hosted on Cloudflare Pages and deploys automatically from `main`.
 
 ```
 .
-├── index.html            # All page content (semantic sections 01–07)
-├── 404.html              # Not-found page (Netlify, Cloudflare Pages, GitHub Pages)
+├── index.html            # All page content: hero, work, capabilities, approach, about, contact
+├── 404.html              # Not-found page (Cloudflare Pages serves it for unknown routes)
 ├── css/styles.css        # Design tokens, layout, components, responsive rules
 ├── js/config.js          # ← Contact details and links. Edit here.
 ├── js/main.js            # Navigation, mobile menu, scroll spy, reveals, config binding
 ├── assets/fonts/         # Self-hosted Inter, Space Grotesk, JetBrains Mono (OFL licences included)
 ├── assets/img/           # Favicon (SVG + PNG), app icons, Open Graph image (1200×630)
 │   └── projects/         # Project screenshots (WebP)
-├── site.webmanifest
-├── robots.txt
 ├── assets/cv/            # Downloadable CV (PDF)
-├── cv-source/            # HTML source the CV PDF is printed from
-├── _headers              # Security headers + caching (Netlify / Cloudflare Pages)
-└── .nojekyll             # Tells GitHub Pages to serve files as-is
+├── cv-source/            # HTML source the CV PDF is printed from (not indexed)
+├── site.webmanifest
+├── robots.txt            # Allows all crawlers, points to the sitemap
+├── sitemap.xml           # Single URL: https://poldre.dev/
+├── _headers              # Security headers, noindex rules, caching (Cloudflare Pages)
+└── .nojekyll             # Legacy GitHub Pages flag; harmless on Cloudflare
 ```
 
 ## Preview locally
@@ -35,7 +38,7 @@ You can also open `index.html` directly in a browser.
 
 ## Configure contact details (one place)
 
-Edit `js/config.js`:
+Edit `js/config.js`. The shape of the file (example values; the real ones are already filled in):
 
 ```js
 email: "hello@yourdomain.com",
@@ -43,23 +46,23 @@ linkedin: "https://www.linkedin.com/in/your-handle/",
 github: "https://github.com/nonkylmik",
 projects: {
   cargohaven: { repo: "" },   // optional public repository URLs
-  larkova:    { repo: "" },
+  larkova:    { repo: "" },   // "" hides the link (Larkova's repository is private)
   seashield:  { repo: "" },   // "Other work" rows
   astra:      { repo: "" }
 },
+showPlaceholders: "auto"      // "auto" | true | false
 ```
 
 Set the email and everything that depends on it appears: the "Start a conversation" button, the email row with its copy button, and the footer link. LinkedIn works the same way, in the hero, mobile menu, contact section and footer.
 
-## Before deploying: checklist
+## Domain and SEO
 
-The planned domain is **poldre.dev**. It is not yet registered or connected, so nothing below is active yet.
+The site's domain is **https://poldre.dev**. It is already written into:
 
-1. Fill in `email` and `linkedin` in `js/config.js`.
-2. Once poldre.dev serves this site: in `index.html` `<head>`, uncomment the **canonical** link and `og:url` (already written for `https://poldre.dev/`).
-3. Change `og:image` and `twitter:image` to absolute URLs (`https://poldre.dev/assets/img/og-image.png`). Some social platforms ignore relative image paths.
-4. Add the portfolio URL to the CV header in `cv-source/cv.html` and regenerate the PDF (see "CV").
-5. Optional: add a `sitemap.xml` and reference it in `robots.txt`.
+- `index.html` `<head>`: canonical link, `og:url`, absolute `og:image` / `twitter:image`, and the JSON-LD `url`.
+- `sitemap.xml` (update `<lastmod>` after real content changes) and the `Sitemap:` line in `robots.txt`.
+
+Still open: add the portfolio URL to the CV header in `cv-source/cv.html` and regenerate the PDF (see "CV").
 
 ## CV
 
@@ -74,16 +77,27 @@ The CV is single-column with real text, so applicant tracking systems can read i
 
 ## Deploy
 
-The site is ready for any static host. There is nothing to build: publish the folder as it is.
+The site is hosted on **Cloudflare Pages**, connected to this GitHub repository. There is nothing to build: the repository root is published as it is.
 
-- **Netlify:** drag the folder into the Netlify dashboard, or connect the repository with publish directory `.` and no build command. `_headers` is applied automatically.
-- **Cloudflare Pages:** create a project, set no build command and output directory `/`. `_headers` is applied automatically.
-- **GitHub Pages:** push to a repository and enable Pages (deploy from branch, root). GitHub Pages ignores `_headers`.
-  - `404.html` uses root-relative paths (`/css/...`). They work on a custom domain or a `username.github.io` repository. For a project site served under `/<repo>/`, change those paths to `/<repo>/css/...`.
+| Setting | Value |
+|---|---|
+| Framework preset | None |
+| Build command | *(empty)* |
+| Build output directory | `/` |
+| Production branch | `main` |
+| Custom domain | `poldre.dev` (`www.poldre.dev` redirects to it with a Cloudflare Redirect Rule) |
+
+**Workflow:** work happens on a branch (`phase-…`), goes to GitHub as a pull request, and is merged into `main`. Every merge into `main` deploys to production. Other branches get preview deployments on `*.pages.dev`, which `_headers` marks `noindex`.
+
+**Cloudflare dashboard:** keep Rocket Loader off and do not enable Zaraz or automatic Web Analytics injection. They add inline or third-party scripts, which the Content Security Policy blocks.
+
+After a deploy, check the browser console for CSP errors, open a non-existent URL to confirm the 404 page, and confirm that no orange placeholder box appears.
 
 ### Security headers (`_headers`)
 
-There is a strict Content Security Policy: everything loads from the site's own origin, with no inline scripts and no inline styles. Also set: `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, and frame-blocking. If you ever add analytics, embeds or external fonts, extend the CSP to allow them.
+There is a strict Content Security Policy: everything loads from the site's own origin, with no inline scripts and no inline styles. Also set: `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, `Cross-Origin-Opener-Policy`, and frame-blocking. HSTS is not needed in the file: the whole `.dev` domain is on browsers' HSTS preload list. If you ever add analytics, embeds or external fonts, extend the CSP to allow them.
+
+`_headers` also sends `X-Robots-Tag: noindex` for the `pages.dev` hosts, `cv-source/` and `README.md` (they are published because the repository root is the site), and sets long caching for fonts and one week for images. Screenshot file names are not versioned: when you replace an image, give it a new name or visitors may see the old one for up to a week.
 
 ## Adding a project
 

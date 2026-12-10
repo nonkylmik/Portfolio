@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# After deploying, add your sitemap location, e.g.:
-# Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
+Sitemap: https://poldre.dev/sitemap.xml
